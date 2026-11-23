@@ -1,5 +1,4 @@
 # Kata 2: entrada y salida de datos
-**Tecnologías:** Java · Maven · Google Gson 2.14.0
 **Autora:** Sofía Rivero Perea 
 ---
 
@@ -77,3 +76,4 @@ La variación principal entre las repeticiones ha sido el tema: primero se traba
 Se comprobó que `movies.tsv` genera 595 objetos `Movie` y que la lectura desde fichero y memoria produce la misma lista.
 También se verificó que el resumen mantiene las cantidades al reordenar las películas y que el escritor genera el mismo contenido en memoria y en fichero.
 Como evidencia de los casos de error se utiliza `películas-error.tsv`. En las otras repeticiones también hay evidencia de estas comprobaciones.
+
