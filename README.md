@@ -42,7 +42,7 @@ Fuera de los paquetes `model` e `io` se encuentran la clase principal **`Main`**
 
 ### Dataset de películas
 
-La URL que he escogido es esta:
+La URL que he escogi es esta:
 https://raw.githubusercontent.com/ibm-watson-data-lab/open-data/master/movies/movies.tsv
 El dataset contiene 595 películas. En el fichero real, las columnas están separadas por tabulaciones. Yo omito la cabecera y divido cada fila mediante:
 
