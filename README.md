@@ -36,7 +36,7 @@ Se pueden ver dos paquetes principales: `model` e `io`.
 | **`io.UrlMovieReader`** | Lee el dataset y crea las películas. |
 | **`io.SummaryWriter`** | Escribe el resumen en un `OutputStream`. |
 | **`MovieSummary`** | Calcula el número de películas por clasificación a partir de una lista. |
-| **`Main`** | Configura la URL, carga los datos y muestra los objetos por consola. |
+| **`Main`** | Coordina la lectura desde URL y fichero, calcula el resumen y lo escribe en consola y archivo. |
 
 Fuera de los paquetes `model` e `io` se encuentran la clase principal **`Main`** y **`MovieSummary`**.
 
@@ -59,7 +59,7 @@ El vídeo corresponde a la primera repetición, sobre películas.
 
 ---
 
-## 5. ## Repeticiones de la kata
+## 5. Repeticiones de la kata
 
 He realizado tres repeticiones con distintos conjuntos de datos. Estos enlaces permiten consultar el código de cada una:
 
@@ -77,5 +77,5 @@ La rama master contiene la versión final y su documentación.
 
 Se comprobó que `movies.tsv` genera 595 objetos `Movie` y que la lectura desde fichero y memoria produce la misma lista.
 También se verificó que el resumen mantiene las cantidades al reordenar las películas y que el escritor genera el mismo contenido en memoria y en fichero.
-Como evidencia de los casos de error se utiliza `películas-error.tsv`. En las otras repeticiones también hay evidencia de estas comprobaciones.
+Como evidencia de los casos de error se utiliza `movies-error.tsv`. En las otras repeticiones también hay evidencia de estas comprobaciones.
 
