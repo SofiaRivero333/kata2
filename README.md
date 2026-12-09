@@ -65,7 +65,7 @@ He realizado tres repeticiones con distintos conjuntos de datos. Estos enlaces p
 
 | Repetición | Versión de consulta | Datos utilizados |
 | --- | --- | --- |
-| R1 | [Consultar código](https://github.com/SofiaRivero333/kata2/tree/b07c45457522bd221a9c0d8432d984daa919aad9) | Películas |
+| R1 | [Consultar R1](https://github.com/SofiaRivero333/kata2/tree/r1-corregida) | Películas |
 | R2 | [Consultar código](https://github.com/SofiaRivero333/kata2/tree/669258d983c7868c19db04b5a2cd2efa61b4aa4d) | Libros |
 | R3 | [Consultar código](https://github.com/SofiaRivero333/kata2/tree/6c2cbe017f089014a001321b4c767304201d8463) | Videojuegos |
 
