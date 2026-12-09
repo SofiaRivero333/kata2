@@ -59,15 +59,17 @@ El vídeo corresponde a la primera repetición, sobre películas.
 
 ---
 
-## 5. Repeticiones de la kata
+## 5. ## Repeticiones de la kata
 
-La variación principal entre las repeticiones ha sido el tema: primero se trabajó con películas, después con libros y, por último, con videojuegos.
+He realizado tres repeticiones con distintos conjuntos de datos. Estos enlaces permiten consultar el código de cada una:
 
-| Repetición | Rama de consulta | Tema |
+| Repetición | Versión de consulta | Datos utilizados |
 | --- | --- | --- |
-| **R1** | **`develop_one`** | **Películas** |
-| **R2** | **`develop_two`** | **Libros** |
-| **R3** | **`develop_third`** | **Videojuegos** |
+| R1 | [Consultar código](https://github.com/SofiaRivero333/kata2/tree/b07c45457522bd221a9c0d8432d984daa919aad9) | Películas |
+| R2 | [Consultar código](https://github.com/SofiaRivero333/kata2/tree/669258d983c7868c19db04b5a2cd2efa61b4aa4d) | Libros |
+| R3 | [Consultar código](https://github.com/SofiaRivero333/kata2/tree/6c2cbe017f089014a001321b4c767304201d8463) | Videojuegos |
+
+La rama master contiene la versión final y su documentación.
 
 ---
 
